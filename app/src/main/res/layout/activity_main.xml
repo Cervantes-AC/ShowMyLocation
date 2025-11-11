@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <fragment
+        android:id="@+id/map_fragment"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:layout_gravity="top">
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Clear Pins" />
+
+        <Button
+            android:id="@+id/btnListPins"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Show Location" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvMarkerCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pins: 0"
+        android:textSize="16sp"
+        android:padding="8dp"
+        android:background="@android:color/white"
+        android:layout_margin="16dp"
+        android:layout_gravity="bottom|start" />
+</FrameLayout>
